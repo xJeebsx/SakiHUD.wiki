@@ -1,8 +1,8 @@
 ## Table Of Contents:
-1. [How To Enable A Fog Crosshair:](https://github.com/xJeebsx/SakiHUD/wiki/_new#how-to-enable-a-fog-crosshair)
-2. [How To Enable A Knuckles Crosshair:](https://github.com/xJeebsx/SakiHUD/wiki/_new#how-to-enable-a-knuckles-crosshair)
-3. [How To Enable A Garm3n Crosshair:](https://github.com/xJeebsx/SakiHUD/wiki/_new#how-to-enable-a-garm3n-crosshair)
-4. [How To Change HUD Crosshair Colours:](https://github.com/xJeebsx/SakiHUD/wiki/_new#how-to-change-hud-crosshair-colours)
+1. [How To Enable A Fog Crosshair:](https://github.com/xJeebsx/SakiHUD/wiki/Enabling-a-HUD-Crosshair#how-to-enable-a-fog-crosshair)
+2. [How To Enable A Knuckles Crosshair:](https://github.com/xJeebsx/SakiHUD/wiki/Enabling-a-HUD-Crosshair#how-to-enable-a-knuckles-crosshair)
+3. [How To Enable A Garm3n Crosshair:](https://github.com/xJeebsx/SakiHUD/wiki/Enabling-a-HUD-Crosshair#how-to-enable-a-garm3n-crosshair)
+4. [How To Change HUD Crosshair Colours:](https://github.com/xJeebsx/SakiHUD/wiki/Enabling-a-HUD-Crosshair#how-to-change-hud-crosshair-colours)
 
 ## How To Enable A Fog Crosshair:
 1. Navigate to your HUD located under __Steam/steamapps/common/Team Fortress 2/tf/custom/SakiHUD__ and open up the _scripts_ folder. Inside of this folder is a folder labelled _crosshairs_.
