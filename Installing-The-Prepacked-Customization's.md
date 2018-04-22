@@ -1,6 +1,6 @@
 ## Table Of Contents:
-1. [How To Install The Minor Customization's](https://github.com/xJeebsx/SakiHUD/wiki/_new#how-to-install-the-minor-customizations)
-2. [How To Install The Themes](https://github.com/xJeebsx/SakiHUD/wiki/_new#how-to-install-a-theme)
+1. [How To Install The Minor Customization's](https://github.com/xJeebsx/SakiHUD/wiki/Installing-The-Prepacked-Customization's#how-to-install-the-minor-customizations)
+2. [How To Install The Themes](https://github.com/xJeebsx/SakiHUD/wiki/Installing-The-Prepacked-Customization's#how-to-install-a-theme)
 
 ## How To Install The Minor Customization's
 1. Inside of the .zip file that you downloaded, there will be a folder labelled __customizations__. Inside of this folder will be a bunch of customizations that you can choose from. Open the folder for the customization you want to use.
